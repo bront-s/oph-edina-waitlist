@@ -12,7 +12,9 @@ jobs:
       - uses: actions/checkout@v4
       - name: Fail if today's data is missing or thin
         run: |
-          TODAY=$(TZ=America/Chicago date +%Y-%m-%d)
+          # GitHub schedule delays now run 8-14h; shift back 10h so a run that lands after CT midnight
+          # still checks the day it was scheduled for (valid until ~10:00 CT the next morning)
+          TODAY=$(TZ=America/Chicago date -d '-10 hours' +%Y-%m-%d)
           BEST=0
           for f in data/waitlist_log_ci.csv data/waitlist_log_ci_b.csv; do
             [ -f "$f" ] || continue
