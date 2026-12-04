@@ -56114,3 +56114,4 @@ ts_ct,ts_utc,waitlist_status,parties_ahead,wait_min_minutes,wait_max_minutes,par
 2026-12-03T15:27:00,2026-12-03T21:27:00.003Z,NO_MODULE,,,,,dom,waitlist module absent
 2026-12-03T15:28:00,2026-12-03T21:28:00.005Z,NO_MODULE,,,,,dom,waitlist module absent
 2026-12-03T15:29:00,2026-12-03T21:29:00.005Z,NO_MODULE,,,,,dom,waitlist module absent
+2026-12-04T06:00:11,2026-12-04T12:00:11.176Z,ERROR,,,,,none,no waitlist data in response or DOM | https://toast.app/r/oph-edina
