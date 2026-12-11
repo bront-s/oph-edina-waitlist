@@ -55196,3 +55196,4 @@ ts_ct,ts_utc,waitlist_status,parties_ahead,wait_min_minutes,wait_max_minutes,par
 2026-12-11T09:27:00,2026-12-11T15:27:00.024Z,OPEN,2,10,20,2,api,
 2026-12-11T09:28:00,2026-12-11T15:28:00.011Z,ERROR,,,,,none,no waitlist data in response or DOM | https://toast.app/r/oph-edina?__cf_chl_rt_tk=CsukHBiE_go5mKjT_3DWcYBilg7D2EFK8hsX2Md3MtKmW4qgEtAreIUkq6GgC46UD7q
 2026-12-11T09:29:00,2026-12-11T15:29:00.005Z,OPEN,7,15,25,2,api,
+2026-12-11T09:30:14,2026-12-11T15:30:14.216Z,ERROR,,,,,none,no waitlist data in response or DOM | https://toast.app/r/oph-edina
