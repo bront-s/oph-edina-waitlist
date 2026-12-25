@@ -63390,3 +63390,14 @@ ts_ct,ts_utc,waitlist_status,parties_ahead,wait_min_minutes,wait_max_minutes,par
 2026-12-25T13:22:00,2026-12-25T19:22:00.005Z,NO_MODULE,,,,,dom,waitlist module absent
 2026-12-25T13:23:00,2026-12-25T19:23:00.005Z,NO_MODULE,,,,,dom,waitlist module absent
 2026-12-25T13:24:00,2026-12-25T19:24:00.005Z,NO_MODULE,,,,,dom,waitlist module absent
+2026-12-25T13:25:00,2026-12-25T19:25:00.001Z,NO_MODULE,,,,,dom,waitlist module absent
+2026-12-25T13:26:00,2026-12-25T19:26:00.003Z,NO_MODULE,,,,,dom,waitlist module absent
+2026-12-25T13:27:00,2026-12-25T19:27:00.005Z,NO_MODULE,,,,,dom,waitlist module absent
+2026-12-25T13:28:00,2026-12-25T19:28:00.004Z,NO_MODULE,,,,,dom,waitlist module absent
+2026-12-25T13:29:00,2026-12-25T19:29:00.005Z,NO_MODULE,,,,,dom,waitlist module absent
+2026-12-25T13:30:00,2026-12-25T19:30:00.005Z,ERROR,,,,,none,no waitlist data in response or DOM | https://toast.app/r/oph-edina
+2026-12-25T13:31:00,2026-12-25T19:31:00.002Z,NO_MODULE,,,,,dom,waitlist module absent
+2026-12-25T13:32:00,2026-12-25T19:32:00.002Z,NO_MODULE,,,,,dom,waitlist module absent
+2026-12-25T13:33:00,2026-12-25T19:33:00.004Z,NO_MODULE,,,,,dom,waitlist module absent
+2026-12-25T13:34:00,2026-12-25T19:34:00.005Z,ERROR,,,,,none,no waitlist data in response or DOM | https://toast.app/r/oph-edina
+2026-12-25T13:35:00,2026-12-25T19:35:00.002Z,NO_MODULE,,,,,dom,waitlist module absent
