@@ -69649,3 +69649,4 @@ ts_ct,ts_utc,waitlist_status,parties_ahead,wait_min_minutes,wait_max_minutes,par
 2026-12-27T13:57:00,2026-12-27T19:57:00.008Z,OPEN,4,10,20,2,api,
 2026-12-27T13:58:00,2026-12-27T19:58:00.023Z,ERROR,,,,,none,no waitlist data in response or DOM | https://toast.app/r/oph-edina
 2026-12-27T13:59:00,2026-12-27T19:59:00.005Z,OPEN,4,10,20,2,api,
+2026-12-27T14:00:35,2026-12-27T20:00:35.895Z,ERROR,,,,,none,no waitlist data in response or DOM | https://toast.app/r/oph-edina
